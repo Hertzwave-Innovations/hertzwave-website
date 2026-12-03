@@ -26,11 +26,11 @@
 <meta property="og:title" content="Hertzwave TerraCAP — Scope 3 from GST Data | Carbon Accounting for India">
 <meta property="og:description" content="Scope 3 is 70%+ of a real footprint. TerraCAP estimates it from the GST filings your suppliers already produce, then automates BRSR, CCTS and CBAM on one audit-ready foundation.">
 <meta property="og:url" content="https://www.hertzwave.in/">
-<meta property="og:image" content="https://www.hertzwave.in/v2/HW-Logo-Ochre.png">
+<meta property="og:image" content="https://www.hertzwave.in/images/HW-Logo-Ochre.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hertzwave TerraCAP — Scope 3 from GST Data">
 <meta name="twitter:description" content="Closing India's Scope 3 blind spot — supplier emissions estimated from GST filings, then BRSR, CCTS and CBAM automated on one audit-ready foundation.">
-<meta name="twitter:image" content="https://www.hertzwave.in/v2/HW-Logo-Ochre.png">
+<meta name="twitter:image" content="https://www.hertzwave.in/images/HW-Logo-Ochre.png">
 
 <script type="application/ld+json">
 {
@@ -127,6 +127,8 @@
     [style*="repeat(4, 1fr)"]{ grid-template-columns:repeat(2, 1fr) !important; }
     [style*="repeat(3, 1fr)"]{ grid-template-columns:repeat(2, 1fr) !important; }
     [data-logowall-row]{ grid-template-columns:1fr !important; gap:14px !important; align-items:start !important; }
+    [data-routes-head], [data-routes-cards]{ grid-template-columns:1fr !important; }
+    [data-routes-diagram]{ display:none !important; }
     [data-logowall-row] > div:first-child > div:last-child{ display:none !important; }
     [data-logowall] [style*="width:212px"]{ width:calc(50% - 7px) !important; min-width:148px; }
   }
@@ -135,6 +137,8 @@
     [style*="repeat(4, 1fr)"], [style*="repeat(5, 1fr)"]{ grid-template-columns:repeat(2, 1fr) !important; }
     [style*="repeat(6, 1fr)"]{ grid-template-columns:repeat(3, 1fr) !important; }
     [style*="font-size: 62px"]{ font-size:34px !important; }
+    [data-routes-cards] button span span:last-child{ display:none; }
+    [data-brochure-strip] > div > div > div:last-child{ font-size:15px !important; }
     [style*="font-size: 54px"]{ font-size:32px !important; }
     [style*="font-size: 52px"]{ font-size:31px !important; }
     [style*="font-size: 42px"]{ font-size:28px !important; }
@@ -252,19 +256,19 @@
           <div style="border: 1px solid rgba(107,208,181,0.12); border-radius: 14px; padding: 18px; margin-bottom: 14px; background: rgba(107,208,181,0.03);">
             <div style="font-family: 'JetBrains Mono'; font-size: 10px; letter-spacing: 0.14em; color: #93aaa0;">TOTAL EMISSIONS</div>
             <div style="display: flex; align-items: baseline; gap: 8px; margin-top: 6px;">
-              <span data-count="216416" data-decimals="0" style="font-family: 'Archivo'; font-weight: 600; font-size: 40px; color: #f2f8f4; letter-spacing: -0.02em;">0</span>
+              <span data-count="216416" data-decimals="0" style="font-family: 'Archivo'; font-weight: 600; font-size: 40px; color: #f2f8f4; letter-spacing: -0.02em;">216,416</span>
               <span style="font-family: 'JetBrains Mono'; font-size: 13px; color: #8fa89c;">tCO₂e</span>
               <span style="margin-left: auto; font-size: 12px; color: #6bd0b5; font-family: 'JetBrains Mono';">↓ 5.2%</span>
             </div>
           </div>
           <div style="display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 16px;">
-            <div style="border: 1px solid rgba(107,208,181,0.10); border-radius: 12px; padding: 12px;"><div style="font-family:'JetBrains Mono';font-size:9px;letter-spacing:0.1em;color:#93aaa0;">SCOPE 1</div><div data-count="19478" style="font-family:'Archivo';font-weight:600;font-size:19px;color:#eaf3ee;margin-top:4px;">0</div><div style="height:4px;border-radius:4px;background:rgba(107,208,181,0.12);margin-top:8px;overflow:hidden;"><div style="width:9%;height:100%;background:#6bd0b5;"></div></div></div>
-            <div style="border: 1px solid rgba(107,208,181,0.10); border-radius: 12px; padding: 12px;"><div style="font-family:'JetBrains Mono';font-size:9px;letter-spacing:0.1em;color:#93aaa0;">SCOPE 2</div><div data-count="41120" style="font-family:'Archivo';font-weight:600;font-size:19px;color:#eaf3ee;margin-top:4px;">0</div><div style="height:4px;border-radius:4px;background:rgba(107,208,181,0.12);margin-top:8px;overflow:hidden;"><div style="width:19%;height:100%;background:#6bd0b5;"></div></div></div>
-            <div style="border: 1px solid rgba(107,208,181,0.10); border-radius: 12px; padding: 12px;"><div style="font-family:'JetBrains Mono';font-size:9px;letter-spacing:0.1em;color:#93aaa0;">SCOPE 3</div><div data-count="155818" style="font-family:'Archivo';font-weight:600;font-size:19px;color:#eaf3ee;margin-top:4px;">0</div><div style="height:4px;border-radius:4px;background:rgba(107,208,181,0.12);margin-top:8px;overflow:hidden;"><div style="width:72%;height:100%;background:#6bd0b5;"></div></div></div>
+            <div style="border: 1px solid rgba(107,208,181,0.10); border-radius: 12px; padding: 12px;"><div style="font-family:'JetBrains Mono';font-size:9px;letter-spacing:0.1em;color:#93aaa0;">SCOPE 1</div><div data-count="19478" style="font-family:'Archivo';font-weight:600;font-size:19px;color:#eaf3ee;margin-top:4px;">19,478</div><div style="height:4px;border-radius:4px;background:rgba(107,208,181,0.12);margin-top:8px;overflow:hidden;"><div style="width:9%;height:100%;background:#6bd0b5;"></div></div></div>
+            <div style="border: 1px solid rgba(107,208,181,0.10); border-radius: 12px; padding: 12px;"><div style="font-family:'JetBrains Mono';font-size:9px;letter-spacing:0.1em;color:#93aaa0;">SCOPE 2</div><div data-count="41120" style="font-family:'Archivo';font-weight:600;font-size:19px;color:#eaf3ee;margin-top:4px;">41,120</div><div style="height:4px;border-radius:4px;background:rgba(107,208,181,0.12);margin-top:8px;overflow:hidden;"><div style="width:19%;height:100%;background:#6bd0b5;"></div></div></div>
+            <div style="border: 1px solid rgba(107,208,181,0.10); border-radius: 12px; padding: 12px;"><div style="font-family:'JetBrains Mono';font-size:9px;letter-spacing:0.1em;color:#93aaa0;">SCOPE 3</div><div data-count="155818" style="font-family:'Archivo';font-weight:600;font-size:19px;color:#eaf3ee;margin-top:4px;">155,818</div><div style="height:4px;border-radius:4px;background:rgba(107,208,181,0.12);margin-top:8px;overflow:hidden;"><div style="width:72%;height:100%;background:#6bd0b5;"></div></div></div>
           </div>
           <div style="display: flex; gap: 14px; align-items: center; border-top: 1px solid rgba(107,208,181,0.10); padding-top: 16px;">
             <div style="width: 74px; height: 74px; border-radius: 50%; background: conic-gradient(#6bd0b5 0turn 0.78turn, #3e6b6a 0.78turn 0.99turn, #294f4c 0.99turn 1turn); display: grid; place-items: center; flex-shrink: 0;">
-              <div style="width: 52px; height: 52px; border-radius: 50%; background: #10302e; display: grid; place-items: center;"><span data-count="78" style="font-family:'Archivo';font-weight:600;font-size:16px;color:#6bd0b5;">0</span></div>
+              <div style="width: 52px; height: 52px; border-radius: 50%; background: #10302e; display: grid; place-items: center;"><span data-count="78" style="font-family:'Archivo';font-weight:600;font-size:16px;color:#6bd0b5;">78</span></div>
             </div>
             <div>
               <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.12em;color:#8fa89c;">SCOPE 3 COVERAGE</div>
@@ -296,65 +300,91 @@
       </div>
     </section>
 
-    <!-- WHO IT'S FOR -->
+    <!-- WHO IT'S FOR — two routes, four audiences -->
     <section id="segments" style="max-width: 1220px; margin: 0 auto; padding: 78px 28px 40px;">
-      <div style="display:grid;grid-template-columns: 1fr 1fr;gap:46px;align-items:center;margin-bottom:44px;">
+      <div data-routes-head style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:46px;align-items:center;margin-bottom:40px;">
         <div>
-          <div style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:0.2em;color:#6bd0b5;margin-bottom:14px;">BUILT FOR FOUR</div>
-          <h2 style="font-family:'Archivo';font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-0.025em;margin:0 0 16px;color:#f2f8f4;">One platform,<br>four ways in.</h2>
-          <p style="font-size:16.5px;line-height:1.6;color:#a7bcb1;margin:0 0 22px;">Whether you own the emissions, advise on them, govern a whole zone, or build on top of the data — TerraCAP meets you where you are.</p>
-          <div style="display:flex;gap:20px;flex-wrap:wrap;">
-            <div style="display:flex;align-items:baseline;gap:8px;"><span style="font-family:'Archivo';font-weight:600;font-size:30px;color:#6bd0b5;">4</span><span style="font-size:12.5px;line-height:1.25;color:#8fa89c;">ways<br>in</span></div>
-            <div style="width:1px;background:rgba(107,208,181,0.18);"></div>
-            <div style="display:flex;align-items:baseline;gap:8px;"><span style="font-family:'Archivo';font-weight:600;font-size:30px;color:#6bd0b5;">1</span><span style="font-size:12.5px;line-height:1.25;color:#8fa89c;">shared<br>data model</span></div>
-          </div>
+          <div style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:0.2em;color:#6bd0b5;margin-bottom:14px;">TWO WAYS TO RUN IT</div>
+          <h2 style="font-family:'Archivo';font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-0.025em;margin:0 0 16px;color:#f2f8f4;">One data core,<br>two ways in.</h2>
+          <p style="font-size:16.5px;line-height:1.6;color:#a7bcb1;margin:0;max-width:520px;">Run a full carbon programme on the TerraCAP platform, or start from the AI assistant you already use. Both write to the same data core, so you can start small and grow into full filings without re-entering anything.</p>
         </div>
-        <div style="position:relative;height:326px;">
-          <div style="position:absolute;inset:0;background:url('images/hw-grid.svg') no-repeat center / cover;opacity:0.16;pointer-events:none;"></div>
-          <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:280px;height:280px;background:radial-gradient(circle,rgba(107,208,181,0.20),transparent 68%);pointer-events:none;"></div>
+        <div data-routes-diagram style="position:relative;height:200px;">
+          <div style="position:absolute;inset:0;background:url('images/hw-grid.svg') no-repeat center / cover;opacity:0.14;pointer-events:none;"></div>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;">
-            <line x1="50" y1="50" x2="16" y2="20" stroke="rgba(107,208,181,0.45)" stroke-width="0.4" stroke-dasharray="1.6 1.6" style="animation:hzdash 4s linear infinite;"></line>
-            <line x1="50" y1="50" x2="84" y2="20" stroke="rgba(107,208,181,0.45)" stroke-width="0.4" stroke-dasharray="1.6 1.6" style="animation:hzdash 4s linear infinite;"></line>
-            <line x1="50" y1="50" x2="16" y2="80" stroke="rgba(107,208,181,0.45)" stroke-width="0.4" stroke-dasharray="1.6 1.6" style="animation:hzdash 4s linear infinite;"></line>
-            <line x1="50" y1="50" x2="84" y2="80" stroke="rgba(107,208,181,0.45)" stroke-width="0.4" stroke-dasharray="1.6 1.6" style="animation:hzdash 4s linear infinite;"></line>
+            <line x1="22" y1="50" x2="50" y2="50" stroke="rgba(107,208,181,0.55)" stroke-width="0.5" stroke-dasharray="1.6 1.6" style="animation:hzdash 4s linear infinite;"></line>
+            <line x1="78" y1="50" x2="50" y2="50" stroke="rgba(201,162,74,0.55)" stroke-width="0.5" stroke-dasharray="1.6 1.6" style="animation:hzdash 4s linear infinite;"></line>
           </svg>
           <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#17423f,#0c2222);border:1px solid rgba(107,208,181,0.5);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(107,208,181,0.28);z-index:2;">
             <span style="font-family:'Archivo';font-weight:600;font-size:15px;color:#f2f8f4;letter-spacing:-0.01em;">TerraCAP</span>
             <span style="font-family:'JetBrains Mono';font-size:7.5px;letter-spacing:0.14em;color:#6bd0b5;margin-top:3px;">DATA CORE</span>
           </div>
-          <div style="position:absolute;left:16%;top:20%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:rgba(9,25,22,0.72);border:1px solid rgba(107,208,181,0.22);border-radius:11px;padding:8px 12px;backdrop-filter:blur(4px);"><span style="font-size:16px;">🏢</span><span style="font-family:'Archivo';font-weight:500;font-size:12.5px;color:#eaf3ee;white-space:nowrap;">Enterprises</span></div>
-          <div style="position:absolute;left:84%;top:20%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:rgba(9,25,22,0.72);border:1px solid rgba(107,208,181,0.22);border-radius:11px;padding:8px 12px;backdrop-filter:blur(4px);"><span style="font-size:16px;">🎯</span><span style="font-family:'Archivo';font-weight:500;font-size:12.5px;color:#eaf3ee;white-space:nowrap;">Consultants</span></div>
-          <div style="position:absolute;left:16%;top:80%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:rgba(9,25,22,0.72);border:1px solid rgba(107,208,181,0.22);border-radius:11px;padding:8px 12px;backdrop-filter:blur(4px);"><span style="font-size:16px;">🏭</span><span style="font-family:'Archivo';font-weight:500;font-size:12.5px;color:#eaf3ee;white-space:nowrap;">Industrial Zones</span></div>
-          <div style="position:absolute;left:84%;top:80%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:rgba(9,25,22,0.72);border:1px solid rgba(107,208,181,0.22);border-radius:11px;padding:8px 12px;backdrop-filter:blur(4px);"><span style="font-size:16px;">⚡</span><span style="font-family:'Archivo';font-weight:500;font-size:12.5px;color:#eaf3ee;white-space:nowrap;">API &amp; Data</span></div>
+          <div style="position:absolute;left:14%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:rgba(9,25,22,0.78);border:1px solid rgba(107,208,181,0.3);border-radius:11px;padding:9px 13px;"><span style="font-size:16px;">🖥️</span><span style="font-family:'Archivo';font-weight:500;font-size:12.5px;color:#eaf3ee;white-space:nowrap;">Platform</span></div>
+          <div style="position:absolute;left:86%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:rgba(9,25,22,0.78);border:1px solid rgba(201,162,74,0.35);border-radius:11px;padding:9px 13px;"><span style="font-size:16px;">✨</span><span style="font-family:'Archivo';font-weight:500;font-size:12.5px;color:#eaf3ee;white-space:nowrap;">AI assistant</span></div>
         </div>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(2,1fr); gap: 18px;">
-        <button onClick="{{ goEnt }}" style="text-align:left;cursor:pointer;background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.4)">
-          <div style="width:46px;height:46px;border-radius:13px;background:rgba(107,208,181,0.10);border:1px solid rgba(107,208,181,0.2);display:grid;place-items:center;font-size:22px;">🏢</div>
-          <div style="font-family:'Archivo';font-weight:600;font-size:22px;color:#f2f8f4;">Enterprises</div>
-          <div style="font-size:14.5px;line-height:1.55;color:#a7bcb1;flex:1;">Move from spreadsheets to real-time Scope 1–3 intelligence. File BRSR, satisfy CBAM buyers, and see your carbon cost before regulators do.</div>
-          <div style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;letter-spacing:0.06em;">Explore for enterprises →</div>
-        </button>
-        <button onClick="{{ goCons }}" style="text-align:left;cursor:pointer;background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.4)">
-          <div style="width:46px;height:46px;border-radius:13px;background:rgba(107,208,181,0.10);border:1px solid rgba(107,208,181,0.2);display:grid;place-items:center;font-size:22px;">🎯</div>
-          <div style="font-family:'Archivo';font-weight:600;font-size:22px;color:#f2f8f4;">Consultants</div>
-          <div style="font-size:14.5px;line-height:1.55;color:#a7bcb1;flex:1;">Run every client from one console. Consultant Mode, the TerraAudit dashboard, and AI mapping cut manual effort so you scale engagements, not headcount.</div>
-          <div style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;letter-spacing:0.06em;">Explore for consultants →</div>
-        </button>
-        <button onClick="{{ goZones }}" style="text-align:left;cursor:pointer;background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.4)">
-          <div style="width:46px;height:46px;border-radius:13px;background:rgba(107,208,181,0.10);border:1px solid rgba(107,208,181,0.2);display:grid;place-items:center;font-size:22px;">🏭</div>
-          <div style="font-family:'Archivo';font-weight:600;font-size:22px;color:#f2f8f4;">Industrial Zones</div>
-          <div style="font-size:14.5px;line-height:1.55;color:#a7bcb1;flex:1;">Govern emissions across every tenant in a cluster or SEZ. Zone-level dashboards, PAT &amp; CCTS positions, and supplier leaderboards in one aggregated view.</div>
-          <div style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;letter-spacing:0.06em;">Explore for zones →</div>
-        </button>
-        <button onClick="{{ goApi }}" style="text-align:left;cursor:pointer;background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.4)">
-          <div style="width:46px;height:46px;border-radius:13px;background:rgba(107,208,181,0.10);border:1px solid rgba(107,208,181,0.2);display:grid;place-items:center;font-size:22px;">⚡</div>
-          <div style="font-family:'Archivo';font-weight:600;font-size:22px;color:#f2f8f4;">API &amp; Domain Intelligence</div>
-          <div style="font-size:14.5px;line-height:1.55;color:#a7bcb1;flex:1;">Emission factors, India-specific tariffs, and framework logic as clean endpoints. Embed carbon intelligence into your own product, ERP, or data pipeline.</div>
-          <div style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;letter-spacing:0.06em;">Explore the API →</div>
-        </button>
+
+      <div data-routes-cards style="display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+
+        <!-- ROUTE 1: PLATFORM -->
+        <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.22);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+            <div style="width:46px;height:46px;border-radius:13px;background:rgba(107,208,181,0.10);border:1px solid rgba(107,208,181,0.2);display:grid;place-items:center;font-size:22px;">🖥️</div>
+            <span style="font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:0.12em;color:#6bd0b5;border:1px solid rgba(107,208,181,0.4);border-radius:999px;padding:5px 10px;">● LIVE</span>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:0.16em;color:#6bd0b5;margin-bottom:6px;">ROUTE 01 · THE PLATFORM</div>
+            <div style="font-family:'Archivo';font-weight:600;font-size:24px;color:#f2f8f4;letter-spacing:-0.01em;">Run your whole carbon programme.</div>
+          </div>
+          <div style="font-size:14.5px;line-height:1.6;color:#a7bcb1;">Full Scope 1–3 inventory, data owners ingesting monthly, live dashboards, and filing-ready BRSR, CCTS, PAT, CBAM and GreenCo packs — with an evidence trail your auditor can work from.</div>
+          <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.14em;color:#8fa89c;margin-top:4px;">BUILT FOR</div>
+          <div style="display:flex;flex-direction:column;gap:8px;flex:1;">
+            <button onClick="{{ goEnt }}" style="text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(9,25,22,0.5);border:1px solid rgba(107,208,181,0.14);border-radius:12px;padding:12px 14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.45)"><span style="display:flex;align-items:center;gap:10px;"><span style="font-size:16px;">🏢</span><span style="font-family:'Archivo';font-weight:600;font-size:14.5px;color:#eaf3ee;">Enterprises</span><span style="font-size:12.5px;color:#8fa89c;">· one system of record</span></span><span style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;">→</span></button>
+            <button onClick="{{ goCons }}" style="text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(9,25,22,0.5);border:1px solid rgba(107,208,181,0.14);border-radius:12px;padding:12px 14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.45)"><span style="display:flex;align-items:center;gap:10px;"><span style="font-size:16px;">🎯</span><span style="font-family:'Archivo';font-weight:600;font-size:14.5px;color:#eaf3ee;">Consultants</span><span style="font-size:12.5px;color:#8fa89c;">· every client, one console</span></span><span style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;">→</span></button>
+            <button onClick="{{ goZones }}" style="text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(9,25,22,0.5);border:1px solid rgba(107,208,181,0.14);border-radius:12px;padding:12px 14px;transition:border-color .2s;" style-hover="border-color:rgba(107,208,181,0.45)"><span style="display:flex;align-items:center;gap:10px;"><span style="font-size:16px;">🏭</span><span style="font-family:'Archivo';font-weight:600;font-size:14.5px;color:#eaf3ee;">Industrial Zones</span><span style="font-size:12.5px;color:#8fa89c;">· every tenant, one view</span></span><span style="font-family:'JetBrains Mono';font-size:12px;color:#6bd0b5;">→</span></button>
+          </div>
+        </div>
+
+        <!-- ROUTE 2: AGENTIC -->
+        <div style="position:relative;overflow:hidden;background:linear-gradient(160deg,#1d3a33,#10291f);border:1px solid rgba(201,162,74,0.30);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:16px;">
+          <div style="position:absolute;top:-90px;right:-90px;width:260px;height:260px;background:radial-gradient(circle,rgba(201,162,74,0.14),transparent 70%);pointer-events:none;"></div>
+          <div style="position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;">
+            <div style="width:46px;height:46px;border-radius:13px;background:rgba(201,162,74,0.10);border:1px solid rgba(201,162,74,0.28);display:grid;place-items:center;font-size:22px;">✨</div>
+            <span style="font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:0.12em;color:#c9a24a;border:1px solid rgba(201,162,74,0.45);border-radius:999px;padding:5px 10px;">EARLY ACCESS · JAN 2027</span>
+          </div>
+          <div style="position:relative;">
+            <div style="font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:0.16em;color:#c9a24a;margin-bottom:6px;">ROUTE 02 · AGENTIC</div>
+            <div style="font-family:'Archivo';font-weight:600;font-size:24px;color:#f2f8f4;letter-spacing:-0.01em;">Start from your AI assistant.</div>
+          </div>
+          <div style="position:relative;font-size:14.5px;line-height:1.6;color:#a7bcb1;">Add the TerraCAP workspace to Claude or another AI assistant, upload a year of bills and invoices, and get a carbon ledger back — every figure traced to its source file. Pay per workflow, with free starter credits.</div>
+          <div style="position:relative;font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.14em;color:#8fa89c;margin-top:4px;">IN EARLY ACCESS</div>
+          <div style="position:relative;display:flex;flex-direction:column;gap:7px;font-size:13.5px;line-height:1.45;color:#c3d6cc;">
+            <div>› Carbon ledger from electricity, fuel and purchase bills</div>
+            <div>› Simplified Scope 3 — purchased goods from invoices</div>
+            <div>› BRSR Core value-chain data: energy, water, waste, workforce</div>
+          </div>
+          <div style="position:relative;font-size:12.5px;line-height:1.5;color:#8fa89c;">Built for MSMEs, suppliers answering buyer requests, and consultants with one-off reports. CBAM, CCTS, PAT, GRI and CSRD on this route are next.</div>
+          <div style="position:relative;display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:4px;">
+            <a href="https://wa.me/919731499119?text=Hi%20Hertzwave%2C%20I%27d%20like%20early%20access%20to%20the%20TerraCAP%20AI-assistant%20workspace." style="font-family:'Archivo';font-weight:600;font-size:14px;color:#1a1408;background:#c9a24a;padding:12px 18px;border-radius:11px;text-decoration:none;">Request early access</a>
+            <button onClick="{{ goApi }}" style="cursor:pointer;background:none;border:none;padding:0;font-family:'JetBrains Mono';font-size:12px;letter-spacing:0.04em;color:#d7c48f;">Building your own product? API &amp; Data →</button>
+          </div>
+        </div>
+
       </div>
     </section>
+
+    <!-- BROCHURE (home) -->
+    <div style="max-width:1220px;margin:0 auto;padding:6px 28px 30px;">
+      <div data-brochure-strip style="display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;background:rgba(17,47,47,0.7);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:18px 22px;">
+        <div style="display:flex;align-items:center;gap:16px;">
+          <a href="v2/hertzwave-brochure.pdf" title="Download the Hertzwave brochure" style="display:block;width:64px;height:64px;flex-shrink:0;border-radius:10px;overflow:hidden;background:#ffffff;border:1px solid rgba(107,208,181,0.2);"><img src="images/brochure-qr.png" alt="QR code to download the Hertzwave brochure" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block;"></a>
+          <div>
+            <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.18em;color:#c9a24a;margin-bottom:5px;">COMPANY BROCHURE · PDF</div>
+            <div style="font-family:'Archivo';font-weight:600;font-size:17px;color:#f2f8f4;">The whole platform in one document — ready to share with your board.</div>
+          </div>
+        </div>
+        <a href="v2/hertzwave-brochure.pdf" download style="font-family:'Archivo';font-weight:600;font-size:14px;color:#08201d;background:#6bd0b5;padding:12px 20px;border-radius:11px;text-decoration:none;white-space:nowrap;">Download the brochure ↓</a>
+      </div>
+    </div>
 
     <!-- INDUSTRIES -->
     <section style="max-width:1220px;margin:0 auto;padding:74px 28px;">
@@ -578,11 +608,11 @@
             <div style="border:1px solid rgba(107,208,181,0.10);border-radius:13px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;">
               <div style="font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:0.1em;color:#93aaa0;">SCOPE MIX</div>
               <div style="display:flex;align-items:center;gap:12px;">
-                <div style="width:56px;height:56px;border-radius:50%;background:conic-gradient(#6bd0b5 0turn 0.71turn,#357f79 0.71turn 0.99turn,#294f4c 0.99turn 1turn);flex-shrink:0;"></div>
+                <div style="width:56px;height:56px;border-radius:50%;background:conic-gradient(#6bd0b5 0turn 0.72turn,#357f79 0.72turn 0.91turn,#294f4c 0.91turn 1turn);flex-shrink:0;"></div>
                 <div style="font-size:11px;line-height:1.7;color:#a7bcb1;">
-                  <div><span style="color:#6bd0b5;">■</span> S2 · 71%</div>
-                  <div><span style="color:#357f79;">■</span> S1 · 28%</div>
-                  <div><span style="color:#294f4c;">■</span> S3 · 1%</div>
+                  <div><span style="color:#6bd0b5;">■</span> S3 · 72%</div>
+                  <div><span style="color:#357f79;">■</span> S2 · 19%</div>
+                  <div><span style="color:#294f4c;">■</span> S1 · 9%</div>
                 </div>
               </div>
             </div>
@@ -668,10 +698,10 @@
       <div style="max-width:1220px;margin:0 auto;padding:0 28px;">
         <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:36px;">
           <div>
-            <div style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:0.2em;color:#6bd0b5;margin-bottom:14px;">SHIPPED IN v1.2</div>
+            <div style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:0.2em;color:#6bd0b5;margin-bottom:14px;">WHAT'S NEW · 2026</div>
             <h2 style="font-family:'Archivo';font-weight:600;font-size:38px;line-height:1.05;letter-spacing:-0.025em;margin:0;color:#f2f8f4;">Moving fast, every quarter.</h2>
           </div>
-          <div style="font-family:'JetBrains Mono';font-size:12px;color:#8fa89c;">Build hwcap-2026.03 · Mar 2026</div>
+          <div style="font-family:'JetBrains Mono';font-size:12px;color:#8fa89c;">Updated Dec 2026</div>
         </div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
           <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:24px;">
@@ -680,9 +710,9 @@
             <div style="font-size:13.5px;line-height:1.55;color:#9db3a8;">IGBC, GreenCo &amp; Green Label automation — Scope 1/2/3, water and waste captured with the right units, site by site.</div>
           </div>
           <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:24px;">
-            <div style="font-family:'JetBrains Mono';font-size:10px;color:#6bd0b5;margin-bottom:12px;">LCA MODULE</div>
-            <div style="font-family:'Archivo';font-weight:600;font-size:18px;color:#f2f8f4;margin-bottom:8px;">Life-cycle assessment</div>
-            <div style="font-size:13.5px;line-height:1.55;color:#9db3a8;">Cradle-to-gate product footprints alongside your organisational inventory — one factor library, no second tool.</div>
+            <div style="font-family:'JetBrains Mono';font-size:10px;color:#c9a24a;margin-bottom:12px;">EARLY ACCESS · JAN 2027</div>
+            <div style="font-family:'Archivo';font-weight:600;font-size:18px;color:#f2f8f4;margin-bottom:8px;">TerraCAP in your AI assistant</div>
+            <div style="font-size:13.5px;line-height:1.55;color:#9db3a8;">Upload a year of bills and invoices from Claude or other AI assistants and get a carbon ledger back — every figure traced to its source file.</div>
           </div>
           <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:24px;">
             <div style="font-family:'JetBrains Mono';font-size:10px;color:#6bd0b5;margin-bottom:12px;">SUPPLIER EVALUATION</div>
@@ -718,6 +748,7 @@
           <p style="font-size:17px;line-height:1.6;color:#b3c8bd;margin:0 auto 32px;max-width:520px;">See TerraCAP mapped to your sector, your facilities, and your reporting cadence.</p>
           <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
             <a href="https://wa.me/919731499119?text=Hi%20Hertzwave%2C%20I%27d%20like%20to%20book%20a%20TerraCAP%20demo." style="font-family:'Archivo';font-weight:600;font-size:15px;color:#08201d;background:#6bd0b5;padding:15px 28px;border-radius:12px;text-decoration:none;box-shadow:0 0 34px rgba(107,208,181,0.34);"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="vertical-align:-3px;margin-right:7px;"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>Chat with us</a>
+            <a href="v2/hertzwave-brochure.pdf" download style="font-family:'Archivo';font-weight:600;font-size:15px;color:#d7e8df;background:rgba(107,208,181,0.06);border:1px solid rgba(107,208,181,0.24);padding:15px 26px;border-radius:13px;text-decoration:none;display:inline-flex;align-items:center;">Download the brochure (PDF)</a>
           </div>
         </div>
       </div>
@@ -745,7 +776,7 @@
     <section style="max-width:1220px;margin:0 auto;padding:20px 28px 30px;">
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
         <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:24px;">
-          <div data-count="70" style="font-family:'Archivo';font-weight:600;font-size:34px;color:#6bd0b5;">0</div>
+          <div data-count="70" style="font-family:'Archivo';font-weight:600;font-size:34px;color:#6bd0b5;">70</div>
           <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">% LOWER PROGRAM COST</div>
           <div style="font-size:13px;color:#9db3a8;margin-top:10px;line-height:1.5;">vs. typical international ESG platforms.</div>
         </div>
@@ -755,12 +786,12 @@
           <div style="font-size:13px;color:#9db3a8;margin-top:10px;line-height:1.5;">From data ingestion to first live report.</div>
         </div>
         <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:24px;">
-          <div data-count="92" style="font-family:'Archivo';font-weight:600;font-size:34px;color:#6bd0b5;">0</div>
+          <div data-count="92" style="font-family:'Archivo';font-weight:600;font-size:34px;color:#6bd0b5;">92</div>
           <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">% DATA QUALITY</div>
           <div style="font-size:13px;color:#9db3a8;margin-top:10px;line-height:1.5;">AI-scored before anything is filed.</div>
         </div>
         <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:24px;">
-          <div data-count="12" style="font-family:'Archivo';font-weight:600;font-size:34px;color:#6bd0b5;">0</div>
+          <div data-count="12" style="font-family:'Archivo';font-weight:600;font-size:34px;color:#6bd0b5;">12</div>
           <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">+ FRAMEWORKS</div>
           <div style="font-size:13px;color:#9db3a8;margin-top:10px;line-height:1.5;">Mapped from one data model.</div>
         </div>
@@ -773,7 +804,7 @@
         <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,34,34,0.92) 0%,rgba(12,34,34,0.55) 45%,rgba(12,34,34,0.15) 100%);"></div>
         <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 40px;max-width:560px;">
           <div style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:0.18em;color:#6bd0b5;margin-bottom:12px;">INDIA TODAY · MIDDLE EAST &amp; EU NEXT</div>
-          <h3 style="font-family:'Archivo';font-weight:600;font-size:26px;line-height:1.1;letter-spacing:-0.02em;color:#f2f8f4;margin:0;">Factors, tariffs and cadences tuned to your region — India today, the Middle East and EU rolling out from August.</h3>
+          <h3 style="font-family:'Archivo';font-weight:600;font-size:26px;line-height:1.1;letter-spacing:-0.02em;color:#f2f8f4;margin:0;">Factors, tariffs and cadences tuned to your region — India today, with the Middle East and EU next.</h3>
         </div>
       </div>
     </section>
@@ -810,9 +841,9 @@
           <div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.12em;color:#93aaa0;">ANNUAL CARBON COST EXPOSURE</div>
           <div style="display:flex;align-items:baseline;gap:8px;margin:10px 0 20px;"><span style="font-family:'Archivo';font-weight:600;font-size:44px;color:#c9a24a;">$5.41M</span><span style="font-family:'JetBrains Mono';font-size:12px;color:#8fa89c;">@ $25/tCO₂e</span></div>
           <div style="display:flex;flex-direction:column;gap:14px;">
-            <div><div style="display:flex;justify-content:space-between;font-size:12px;color:#c3d6cc;margin-bottom:5px;"><span>Scope 2 · Electricity</span><span style="font-family:'JetBrains Mono';color:#8fa89c;">71%</span></div><div style="height:6px;background:rgba(107,208,181,0.10);border-radius:6px;overflow:hidden;"><div style="width:71%;height:100%;background:#6bd0b5;"></div></div></div>
-            <div><div style="display:flex;justify-content:space-between;font-size:12px;color:#c3d6cc;margin-bottom:5px;"><span>Scope 1 · Fleet &amp; facilities</span><span style="font-family:'JetBrains Mono';color:#8fa89c;">28%</span></div><div style="height:6px;background:rgba(107,208,181,0.10);border-radius:6px;overflow:hidden;"><div style="width:28%;height:100%;background:#4fb98a;"></div></div></div>
-            <div><div style="display:flex;justify-content:space-between;font-size:12px;color:#c3d6cc;margin-bottom:5px;"><span>Scope 3 · Purchased goods</span><span style="font-family:'JetBrains Mono';color:#8fa89c;">1%</span></div><div style="height:6px;background:rgba(107,208,181,0.10);border-radius:6px;overflow:hidden;"><div style="width:6%;height:100%;background:#294f4c;"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;color:#c3d6cc;margin-bottom:5px;"><span>Scope 3 · Purchased goods &amp; logistics</span><span style="font-family:'JetBrains Mono';color:#8fa89c;">72%</span></div><div style="height:6px;background:rgba(107,208,181,0.10);border-radius:6px;overflow:hidden;"><div style="width:72%;height:100%;background:#6bd0b5;"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;color:#c3d6cc;margin-bottom:5px;"><span>Scope 2 · Electricity</span><span style="font-family:'JetBrains Mono';color:#8fa89c;">19%</span></div><div style="height:6px;background:rgba(107,208,181,0.10);border-radius:6px;overflow:hidden;"><div style="width:19%;height:100%;background:#4fb98a;"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;color:#c3d6cc;margin-bottom:5px;"><span>Scope 1 · Fleet &amp; facilities</span><span style="font-family:'JetBrains Mono';color:#8fa89c;">9%</span></div><div style="height:6px;background:rgba(107,208,181,0.10);border-radius:6px;overflow:hidden;"><div style="width:9%;height:100%;background:#294f4c;"></div></div></div>
           </div>
         </div>
       </div>
@@ -931,10 +962,10 @@
             </div>
           </div>
           <div style="display:flex;flex-direction:column;gap:12px;">
-            <div style="border:1px solid rgba(107,208,181,0.12);border-radius:13px;padding:16px;"><div style="font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:0.1em;color:#93aaa0;">ZONE TOTAL</div><div style="display:flex;align-items:baseline;gap:6px;margin-top:6px;"><span data-count="1284500" style="font-family:'Archivo';font-weight:600;font-size:28px;color:#f2f8f4;">0</span><span style="font-family:'JetBrains Mono';font-size:11px;color:#8fa89c;">tCO₂e</span></div></div>
+            <div style="border:1px solid rgba(107,208,181,0.12);border-radius:13px;padding:16px;"><div style="font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:0.1em;color:#93aaa0;">ZONE TOTAL</div><div style="display:flex;align-items:baseline;gap:6px;margin-top:6px;"><span data-count="1284500" style="font-family:'Archivo';font-weight:600;font-size:28px;color:#f2f8f4;">1,284,500</span><span style="font-family:'JetBrains Mono';font-size:11px;color:#8fa89c;">tCO₂e</span></div></div>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-              <div style="border:1px solid rgba(107,208,181,0.12);border-radius:13px;padding:14px;"><div style="font-family:'JetBrains Mono';font-size:9px;color:#93aaa0;">PAT COMPLIANT</div><div data-count="38" style="font-family:'Archivo';font-weight:600;font-size:22px;color:#6bd0b5;margin-top:4px;">0</div><div style="font-family:'JetBrains Mono';font-size:9px;color:#8fa89c;">of 42 units</div></div>
-              <div style="border:1px solid rgba(107,208,181,0.12);border-radius:13px;padding:14px;"><div style="font-family:'JetBrains Mono';font-size:9px;color:#93aaa0;">CCTS READY</div><div data-count="90" style="font-family:'Archivo';font-weight:600;font-size:22px;color:#6bd0b5;margin-top:4px;">0</div><div style="font-family:'JetBrains Mono';font-size:9px;color:#8fa89c;">% of zone load</div></div>
+              <div style="border:1px solid rgba(107,208,181,0.12);border-radius:13px;padding:14px;"><div style="font-family:'JetBrains Mono';font-size:9px;color:#93aaa0;">PAT COMPLIANT</div><div data-count="38" style="font-family:'Archivo';font-weight:600;font-size:22px;color:#6bd0b5;margin-top:4px;">38</div><div style="font-family:'JetBrains Mono';font-size:9px;color:#8fa89c;">of 42 units</div></div>
+              <div style="border:1px solid rgba(107,208,181,0.12);border-radius:13px;padding:14px;"><div style="font-family:'JetBrains Mono';font-size:9px;color:#93aaa0;">CCTS READY</div><div data-count="90" style="font-family:'Archivo';font-weight:600;font-size:22px;color:#6bd0b5;margin-top:4px;">90</div><div style="font-family:'JetBrains Mono';font-size:9px;color:#8fa89c;">% of zone load</div></div>
             </div>
           </div>
         </div>
@@ -1048,7 +1079,7 @@
 
     <section style="background:#112f2f;border-top:1px solid rgba(107,208,181,0.08);border-bottom:1px solid rgba(107,208,181,0.08);padding:52px 0;">
       <div style="max-width:1220px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center;">
-        <div><div data-count="99" data-decimals="1" style="font-family:'Archivo';font-weight:600;font-size:32px;color:#6bd0b5;">0</div><div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">% UPTIME SLA</div></div>
+        <div><div data-count="99.9" data-decimals="1" style="font-family:'Archivo';font-weight:600;font-size:32px;color:#6bd0b5;">99.9</div><div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">% UPTIME SLA</div></div>
         <div><div style="font-family:'Archivo';font-weight:600;font-size:32px;color:#6bd0b5;">In-region</div><div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">DATA RESIDENCY</div></div>
         <div><div style="font-family:'Archivo';font-weight:600;font-size:32px;color:#6bd0b5;">REST</div><div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">JSON · VERSIONED</div></div>
         <div><div style="font-family:'Archivo';font-weight:600;font-size:32px;color:#6bd0b5;">DPDPA</div><div style="font-family:'JetBrains Mono';font-size:10px;letter-spacing:0.1em;color:#8fa89c;margin-top:6px;">& GDPR ALIGNED</div></div>
@@ -1221,7 +1252,7 @@
     <section style="max-width:1220px;margin:0 auto;padding:40px 28px;">
       <div style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:0.16em;color:#93aaa0;margin-bottom:18px;">CERTIFICATION &amp; COMPLIANCE</div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
-        <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:26px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-family:'Archivo';font-weight:600;font-size:19px;color:#f2f8f4;">ISO 27001</span><span style="font-family:'JetBrains Mono';font-size:9px;color:#6bd0b5;border:1px solid rgba(107,208,181,0.4);border-radius:999px;padding:4px 9px;">COMPLIANT</span></div><p style="font-size:13.5px;line-height:1.55;color:#a7bcb1;margin:0;">Aligned to ISO 27001 controls and compliant — formal certification not currently pursued.</p></div>
+        <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:26px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-family:'Archivo';font-weight:600;font-size:19px;color:#f2f8f4;">ISO 27001</span><span style="font-family:'JetBrains Mono';font-size:9px;color:#6bd0b5;border:1px solid rgba(107,208,181,0.4);border-radius:999px;padding:4px 9px;">ALIGNED</span></div><p style="font-size:13.5px;line-height:1.55;color:#a7bcb1;margin:0;">Security controls aligned to ISO 27001. This is a self-assessment, not a certification.</p></div>
         <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:26px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-family:'Archivo';font-weight:600;font-size:19px;color:#f2f8f4;">GDPR</span><span style="font-family:'JetBrains Mono';font-size:9px;color:#6bd0b5;border:1px solid rgba(107,208,181,0.4);border-radius:999px;padding:4px 9px;">COMPLIANT</span></div><p style="font-size:13.5px;line-height:1.55;color:#a7bcb1;margin:0;">Compliant with EU GDPR for the processing of personal data.</p></div>
         <div style="background:linear-gradient(160deg,#163a39,#0e2b2a);border:1px solid rgba(107,208,181,0.14);border-radius:18px;padding:26px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><span style="font-family:'Archivo';font-weight:600;font-size:19px;color:#f2f8f4;">DPDPA 2023</span><span style="font-family:'JetBrains Mono';font-size:9px;color:#6bd0b5;border:1px solid rgba(107,208,181,0.4);border-radius:999px;padding:4px 9px;">COMPLIANT</span></div><p style="font-size:13.5px;line-height:1.55;color:#a7bcb1;margin:0;">Compliant with India's DPDPA 2023 — consent management and data-retention controls built in.</p></div>
       </div>
@@ -1280,6 +1311,7 @@
           <button onClick="{{ goResources }}" style="text-align:left;background:none;border:none;padding:0;cursor:pointer;font-family:'Archivo';font-size:13.5px;color:#a7bcb1;">Resources</button>
           <button onClick="{{ goAbout }}" style="text-align:left;background:none;border:none;padding:0;cursor:pointer;font-family:'Archivo';font-size:13.5px;color:#a7bcb1;">About</button>
           <button onClick="{{ goLegal }}" style="text-align:left;background:none;border:none;padding:0;cursor:pointer;font-family:'Archivo';font-size:13.5px;color:#a7bcb1;">Security &amp; Legal</button>
+          <a href="v2/hertzwave-brochure.pdf" download style="font-family:'Archivo';font-size:13.5px;color:#a7bcb1;text-decoration:none;">Company brochure (PDF)</a>
         </div>
       </div>
       <div>
@@ -1293,7 +1325,7 @@
     </div>
     <div style="max-width: 1220px; margin: 0 auto; padding: 20px 28px; border-top: 1px solid rgba(107,208,181,0.08); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
       <div style="font-family:'JetBrains Mono';font-size:11px;color:#8ba095;">© 2024–2026 Hertzwave Innovations Pvt Ltd</div>
-      <div style="font-family:'JetBrains Mono';font-size:11px;color:#8ba095;">ISO 27001 · GDPR · DPDPA 2023 — compliant</div>
+      <div style="font-family:'JetBrains Mono';font-size:11px;color:#8ba095;">ISO 27001-aligned · GDPR &amp; DPDPA 2023 compliant</div>
     </div>
   </footer>
 
